@@ -6,7 +6,7 @@
 
 **DSP engineer · musician · systems-minded builder**
 
-I build tools where code becomes sound—and experiments become reliable systems.
+I build tools where code becomes sound, and experiments become reliable systems.
 
 </div>
 
@@ -48,11 +48,11 @@ A license-aware CLI, Python API, and MCP server for collecting public audio with
 <tr>
 <td width="50%" valign="top">
 
-### [Melchior](https://github.com/Losera/Melchior)
+### LANTERN(https://github.com/Losera/LANTERN)
 
-**Instrumentation for AI-assisted engineering**
+**Framing-sensitivity testing for AI decisions**
 
-A deliberately narrow measurement layer for recording prompts, edits, timing, and outcomes—because useful automation begins with evidence.
+LANTERN is an auditable harness for one narrow question: does the same evidence, presented differently, change an AI system's recommendation
 
 `Python` `observability` `developer tooling`
 
