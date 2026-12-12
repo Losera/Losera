@@ -48,7 +48,7 @@ A license-aware CLI, Python API, and MCP server for collecting public audio with
 <tr>
 <td width="50%" valign="top">
 
-### LANTERN(https://github.com/Losera/LANTERN)
+### [LANTERN](https://github.com/Losera/LANTERN)
 
 **Framing-sensitivity testing for AI decisions**
 
